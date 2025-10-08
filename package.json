@@ -1,0 +1,9 @@
+{
+  "name": "gigbot",
+  "version": "1.0.0",
+  "description": "bot for chatting with gigbanc internal documentation",
+  "main": "gigbot/src/index.ts",
+  "repository": "https://github.com/3cognito/gigbot",
+  "author": "Tommy, Ubongabasi",
+  "license": "MIT"
+}
