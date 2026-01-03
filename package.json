@@ -2,8 +2,32 @@
   "name": "gigbot",
   "version": "1.0.0",
   "description": "bot for chatting with gigbanc internal documentation",
-  "main": "gigbot/src/index.ts",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "index": "tsx src/cli/index-docs.ts",
+    "query": "tsx src/cli/query.ts",
+    "slack": "tsx src/slack/bot.ts"
+  },
   "repository": "https://github.com/3cognito/gigbot",
   "author": "Tommy, Ubongabasi",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "@slack/bolt": "^3.17.1",
+    "chromadb": "^1.8.1",
+    "dotenv": "^16.4.1",
+    "langchain": "^0.1.25",
+    "node-cron": "^3.0.3",
+    "openai": "^4.28.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  }
 }
